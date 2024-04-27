@@ -3,7 +3,7 @@
 ----------
 #### Diagramas y modelos ABP: Ghost
 * [Diagrama de Arquitectura](Diagrama-arquitectura)
-* [Diagrama de Contexto](Diagrama-contexto)
+* [Diagrama de Contexto](Diagrama-de-Contexto)
 * [Modelo de Datos](Modelo-datos)
 ----------
 #### Pros y Contras
