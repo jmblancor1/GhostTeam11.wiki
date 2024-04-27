@@ -8,7 +8,7 @@
 ----------
 #### Pros y contras
 * [Cypress](Pros-y-Contras#cypress)
-* [RIPupet](Pros-y-Contras)
+* [RIPupet](Pros-y-Contras#ripuppet)
 ----------
 #### Glosario
 * [Glosario de conceptos](Glosario)
