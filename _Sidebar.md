@@ -1,10 +1,10 @@
 #### Generalidades del proyecto
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 ----------
-#### Modelo conceptual
-* [Modelo conceptual David](Modelo-conceptual-David)
-* [Modelo conceptual Victor](Modelo-Victor-V2)
-* [Modelo conceptual unificado](Modelo-Conceptual-Unificado-V2)
+#### Diagramas y modelos ABP: Ghost
+* [Diagrama de Arquitectura](Diagrama-arquitectura)
+* [Diagrama de Contexto](Diagrama-contexto)
+* [Modelo de Datos](Modelo-datos)
 ----------
 #### Pros y Contras
 * [Cypress](Pros-y-Contras#cypress)
