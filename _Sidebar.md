@@ -7,9 +7,8 @@
 * [Modelo conceptual unificado](Modelo-Conceptual-Unificado-V2)
 ----------
 #### Pros y contras
-* [Cypress](Historias-de-usuario-David)
-* [RIPupet](Historia-de-Usuario-by-Victor)
-* [Historias de usuario unificado](Historia-de-Usuario-Unificado)
+* [Cypress](Pros-y-Contras)
+* [RIPupet](Pros-y-Contras)
 ----------
 #### Glosario
 * [Glosario de conceptos](Glosario)
