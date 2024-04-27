@@ -2,9 +2,9 @@
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 ----------
 #### Diagramas y modelos ABP: Ghost
-* [Diagrama de Arquitectura](Diagrama-arquitectura)
+* [Diagrama de Arquitectura](Diagrama-de-Arquitectura)
 * [Diagrama de Contexto](Diagrama-de-Contexto)
-* [Modelo de Datos](Modelo-datos)
+* [Modelo de Datos](Modelo-de-datos)
 ----------
 #### Pros y Contras
 * [Cypress](Pros-y-Contras#cypress)
