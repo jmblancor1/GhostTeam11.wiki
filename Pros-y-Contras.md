@@ -1,7 +1,10 @@
-## Pros y Contras
+## Cypress
 
-|Pros                        |Contras                     |
-|--------------------------------|---------------------------|
-|Las pruebas en Cypress son más económicas. |Las pruebas en Cypress se pueden estancar la ejecución de la prueba.    |
-|Cypress es muy flexible y existe bastante documentación en internet. |La interfaz del software de pruebas Cypress no es intuitiva.|
-|Cypreess facilita la construcción de pruebas al permitir usar un lenguaje de programación como el JavaScript.|Se requieren conocimientos avanzados en programación para desarrollar las pruebas en Cypress.|
+|Nº|Pros                        |Contras                     |
+|---|--------------------------------|---------------------------|
+|**1.**|**Fácil de configurar:** Cypress es fácil de instalar y configurar, lo que permite a los equipos comenzar rápidamente con las pruebas automatizadas. |**Soporte limitado para navegadores:** Aunque Cypress ofrece soporte para varios navegadores, está más orientado hacia Chrome, lo que puede ser una limitación si necesitas probar en otros navegadores.|
+|**2**|**API intuitiva:** Cypress ofrece una API intuitiva y fácil de usar que permite a los desarrolladores y tester escribir casos de prueba de manera clara y concisa.|**No es adecuado para pruebas de carga y rendimiento:** Cypress está diseñado principalmente para pruebas de integración y de extremo a extremo, por lo que puede no ser la mejor opción para pruebas de carga y rendimiento.|
+|**3.**|**Pruebas en tiempo real:** Una de las características más destacadas de Cypress es su capacidad para ejecutar pruebas en tiempo real mientras interactúas con la aplicación, lo que facilita la depuración de problemas y la visualización del comportamiento de la aplicación.|**Falta de compatibilidad con aplicaciones móviles:** Cypress se centra en pruebas web, por lo que no es adecuado para pruebas automatizadas de aplicaciones móviles nativas.|
+|**4.**|**Arquitectura moderna:** Cypress está construido sobre tecnologías modernas como JavaScript, lo que lo hace familiar y accesible para muchos desarrolladores web.|**Problemas de acceso a elementos DOM en aplicaciones complejas:** En algunas aplicaciones web muy complejas, Cypress puede enfrentar desafíos para acceder a elementos DOM, lo que puede dificultar la escritura de pruebas efectivas.
+|**5.**|**Amplia comunidad y soporte:** Cypress cuenta con una comunidad activa de usuarios y una amplia documentación, lo que facilita encontrar ayuda y recursos adicionales cuando sea necesario.|**Curva de aprendizaje inicial:** Aunque Cypress es relativamente fácil de usar, puede haber una curva de aprendizaje inicial para aquellos que no están familiarizados con el enfoque de pruebas de extremo a extremo o con las herramientas de pruebas automatizadas en general.
+|**6.**|**Capturas de pantalla y videos automáticos:** Cypress puede capturar automáticamente capturas de pantalla y videos de las pruebas, lo que facilita la reproducción y el análisis de los resultados.|**Limitaciones en la ejecución distribuida:** Cypress tiene algunas limitaciones en cuanto a la ejecución distribuida de pruebas, lo que puede ser un problema para equipos que necesitan ejecutar pruebas en paralelo en múltiples entornos.
