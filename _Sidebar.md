@@ -6,7 +6,7 @@
 * [Diagrama de Contexto](Diagrama-de-Contexto)
 * [Modelo de Datos](Modelo-de-datos)
 ----------
-#### Pros y Contras
+#### Pros y contras herramientas para automatización
 * [Cypress](Pros-y-Contras#cypress)
 * [RIPuppet](Pros-y-Contras#ripuppet)
 ----------
