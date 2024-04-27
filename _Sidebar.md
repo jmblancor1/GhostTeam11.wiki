@@ -6,9 +6,9 @@
 * [Modelo conceptual Victor](Modelo-Victor-V2)
 * [Modelo conceptual unificado](Modelo-Conceptual-Unificado-V2)
 ----------
-#### Pros y contras
+#### Pros y Contras
 * [Cypress](Pros-y-Contras#cypress)
-* [RIPupet](Pros-y-Contras#ripuppet)
+* [RIPuppet](Pros-y-Contras#ripuppet)
 ----------
 #### Glosario
 * [Glosario de conceptos](Glosario)
