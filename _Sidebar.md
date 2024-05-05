@@ -14,4 +14,4 @@
 * [Glosario de conceptos](Glosario)
 ----------
 #### 20 escenarios Cypress y Kraken
-* [Escenarios](Escenarios Kraken y Cypress)
+* [Escenarios](20-Escenarios-Kraken-y-Cypress)
