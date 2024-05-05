@@ -18,10 +18,10 @@ Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con
 
 | Id escenario  | Funcionalidad | Escenario    | Tipo de escenario |
 |---------------|---------------|--------------|-------------------|
-| 1             | Settings      |Acceder a las configuraciones de ghost: Información de publicación.    |                   |
-| 2             | Settings      |Acceder a las configuraciones de ghost: Metadatos                      |                   |
-| 3             | Settings      |Acceder a las configuraciones de ghost: Personas (staff)               |                   |
-| 4             | Settings      |Acceder a las configuraciones de ghost: Añadir código a una publicación|                   |
+| 1             | Settings      |Acceder a las configuraciones de ghost: Información de publicación.    |Positivo           |
+| 2             | Settings      |Acceder a las configuraciones de ghost: Metadatos                      |Positivo           |
+| 3             | Settings      |Acceder a las configuraciones de ghost: Personas (staff)               |Mixto              |
+| 4             | Settings      |Acceder a las configuraciones de ghost: Añadir código a una publicación|Positivo           |
 | 5             | Settings      |              |                   |
 | 6             | Pages         |              |                   |
 | 7             | Pages         |              |                   |
