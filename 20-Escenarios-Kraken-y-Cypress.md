@@ -1,7 +1,40 @@
 # Funcionalidades
 
-| Encabezado 1 | Encabezado 2 | Encabezado 3 | Encabezado 4 |
-|--------------|--------------|--------------|--------------|
-| Celda 1,1    | Celda 1,2    | Celda 1,3    | Celda 1,4    |
-| Celda 2,1    | Celda 2,2    | Celda 2,3    | Celda 2,4    |
-| Celda 3,1    | Celda 3,2    | Celda 3,3    | Celda 3,4    |
+Se seleccionaron las siguientes funcionalidades de Ghost sobre las que se ejecutaron las pruebas automatizadas E2E.
+
+## 1. Settings:
+
+## 2. Pages:
+
+## 3. Posts:
+
+## 4. Members:
+
+## 5. Tags:
+
+# Escenarios
+
+Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con Kraken como con Cypress.
+
+| Id escenario  | Funcionalidad | Escenario    | Tipo de escenario |
+|---------------|---------------|--------------|-------------------|
+| 1             | Settings      |              |                   |
+| 2             | Settings      |              |                   |
+| 3             | Settings      |              |                   |
+| 4             | Settings      |              |                   |
+| 5             | Settings      |              |                   |
+| 6             | Pages         |              |                   |
+| 7             | Pages         |              |                   |
+| 8             | Pages         |              |                   |
+| 9             | Pages         |              |                   |
+| 10            | Pages         |              |                   |
+| 11            | Posts         |              |                   |
+| 12            | Posts         |              |                   |
+| 13            | Posts         |              |                   |
+| 14            | Posts         |              |                   |
+| 15            | Posts         |              |                   |
+| 16            | Members       |              |                   |
+| 17            | Members       |              |                   |
+| 18            | Members       |              |                   |
+| 19            | Tags          |              |                   |
+| 20            | Tags          |              |                   |
