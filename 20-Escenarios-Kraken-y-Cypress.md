@@ -9,6 +9,7 @@ Se seleccionaron las siguientes funcionalidades de Ghost sobre las que se ejecut
 La funcionalidad de "Pages" permite a los administradores gestionar todas las acciones relacionadas con la publicación de páginas usando Ghost. Entre estas acciones se encuentran la creación, edición, eliminación, publicación al momento y publicación de manera programada de páginas.
 
 ## 3. Posts:
+La funcionalidad de “Draft” es un apartado de Posts que permite a los administradores del sitio web gestionar los post con la categoría draft, esta subcatecoria de post tiene las operaciones: adición, edición y eliminación de posts con estado drafts.
 
 ## 4. Members:
 
