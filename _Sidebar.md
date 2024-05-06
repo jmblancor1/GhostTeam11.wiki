@@ -9,6 +9,7 @@
 #### Pros y contras herramientas para automatización
 * [Cypress](Pros-y-Contras#cypress)
 * [RIPuppet](Pros-y-Contras#ripuppet)
+* [Kraken](Pros-y-Contras#kraken)
 ----------
 #### Glosario
 * [Glosario de conceptos](Glosario)
