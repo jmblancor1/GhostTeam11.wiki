@@ -10,7 +10,11 @@ Se seleccionaron las siguientes funcionalidades de Ghost sobre las que se ejecut
 
 ## 4. Members:
 
+La funcionalidad de “Members” permite a los administradores del sitio web gestionar los usuarios registrados, incluyendo la adición, edición y eliminación de miembros.
+
 ## 5. Tags:
+
+La funcionalidad de “Tags” es una herramienta para organizar, buscar y relacionar el contenido dentro de un sitio web, lo que mejora la experiencia del usuario y facilita la gestión del contenido para los creadores.
 
 # Escenarios
 
