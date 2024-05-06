@@ -1,4 +1,4 @@
-A continuación, encontrará algunos pros y contras de dos herramientas de automatización de pruebas ampliamente utilizadas: RIPuppet y Cypress. Ambas herramientas son valoradas por su capacidad para automatizar pruebas de extremo a extremo en aplicaciones web, pero difieren en cuanto a su enfoque, características y facilidad de uso.
+A continuación, encontrará algunos pros y contras de dos herramientas de automatización de pruebas ampliamente utilizadas: RIPuppet, Cypress y Kraken. Estas herramientas son valoradas por su capacidad para automatizar pruebas de extremo a extremo en aplicaciones web, pero difieren en cuanto a su enfoque, características y facilidad de uso.
 
 ## Cypress
 
@@ -26,3 +26,6 @@ A continuación, encontrará algunos pros y contras de dos herramientas de autom
 
 |Nº |Pros                            |Contras                     |
 |---|--------------------------------|---------------------------|
+|**1.**|**Estructura organizada:** Kraken proporciona una estructura organizada y modular para construir aplicaciones web, lo que facilita la creación y el mantenimiento de aplicaciones más grandes y complejas.|**Curva de aprendizaje:** Aunque Kraken proporciona una estructura organizada, puede tener una curva de aprendizaje para aquellos que no están familiarizados con el desarrollo de aplicaciones web.|
+|**2.**|** Extensible:** Kraken es extensible y permite integrar fácilmente otras bibliotecas y módulos de Node.js para satisfacer las necesidades específicas de la aplicación|**Documentación limitada:** Aunque Kraken tiene documentación, puede no ser tan completa o extensa como la de otros frameworks populares.|
+|**3.**|**Arquitectura modular:** Kraken utiliza una arquitectura modular basada en Express.js, lo que permite a los desarrolladores organizar su código de manera más limpia y modularizada.|**Madurez y mantenimiento:**  Aunque Kraken ha sido utilizado en varios proyectos y tiene una comunidad activa, puede que no tenga la misma cantidad de recursos y soporte que otros frameworks más establecidos como Express.|
