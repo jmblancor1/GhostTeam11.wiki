@@ -27,7 +27,7 @@ Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con
 | 3             | Settings      | Acceder a las configuraciones de ghost: Personas (staff)               |Mixto              |
 | 4             | Settings      | Acceder a las configuraciones de ghost: Añadir código a una publicación|Positivo           |
 | 5             | Settings      |              |                   |
-| 6             | Pages         | **Crear una página:** 1) Ingresar a Ghost con credenciales. 2) Dar clic en "Pages". 3) Dar clic en "New page" 4) En el título de la página, ingresar un texto no mayor a 255 caracteres 5) (Opcional) En el cuerpo de la página, ingresar un texto 6) Dar clic en "Publish" 7) Dar clic en "Continue, final review" 8) Dar clic en "Publish page, right now" 9) Ir a la ULR de [páginas](https://ghost-grupo-11.onrender.com/ghost/#/pages) de Ghost | Positivo|
+| 6             | Pages         | **Crear una página:** 1) Ingresar a Ghost con credenciales. 2) Dar clic en "Pages". 3) Dar clic en "New page" 4) En el título de la página, ingresar un texto no mayor a 255 caracteres 5) (Opcional) En el cuerpo de la página, ingresar un texto 6) Dar clic en "Publish" 7) Dar clic en "Continue, final review" 8) Dar clic en "Publish page, right now" 9) Ir a la ULR de [páginas](https://ghost-grupo-11.onrender.com/ghost/#/pages) de Ghost 10) Se debe verificar que en la lista de páginas se encuentre la página creada y en estado "PUBLISHED" | Positivo|
 | 7             | Pages         |              | Positivo |
 | 8             | Pages         |              | Negativo |
 | 9             | Pages         |              |                   |
