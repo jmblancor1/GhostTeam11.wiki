@@ -3,6 +3,7 @@
 Se seleccionaron las siguientes funcionalidades de Ghost sobre las que se ejecutaron las pruebas automatizadas E2E.
 
 ## 1. Settings:
+Para los usuarios de Ghost, se puede utilizar un archivo de configuración personalizado para anular el comportamiento predeterminado de Ghost. Esto le proporciona una variedad de opciones para configurar su publicación según sus necesidades.
 
 ## 2. Pages:
 
