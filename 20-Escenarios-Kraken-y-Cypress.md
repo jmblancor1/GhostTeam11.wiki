@@ -18,14 +18,14 @@ Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con
 
 | Id escenario  | Funcionalidad | Escenario    | Tipo de escenario |
 |---------------|---------------|--------------|-------------------|
-| 1             | Settings      |Acceder a las configuraciones de ghost: Información de publicación.    |Positivo           |
-| 2             | Settings      |Acceder a las configuraciones de ghost: Metadatos                      |Positivo           |
-| 3             | Settings      |Acceder a las configuraciones de ghost: Personas (staff)               |Mixto              |
-| 4             | Settings      |Acceder a las configuraciones de ghost: Añadir código a una publicación|Positivo           |
+| 1             | Settings      | Acceder a las configuraciones de ghost: Información de publicación.    |Positivo           |
+| 2             | Settings      | Acceder a las configuraciones de ghost: Metadatos                      |Positivo           |
+| 3             | Settings      | Acceder a las configuraciones de ghost: Personas (staff)               |Mixto              |
+| 4             | Settings      | Acceder a las configuraciones de ghost: Añadir código a una publicación|Positivo           |
 | 5             | Settings      |              |                   |
-| 6             | Pages         |              |                   |
-| 7             | Pages         |              |                   |
-| 8             | Pages         |              |                   |
+| 6             | Pages         | Crear una página: 1) Ingresar a Ghost con credenciales. 2) Dar clic en "Pages". 3) Dar clic en "New page" 4) En el título de la página, ingresar un texto no mayor a 255 caracteres 5) (Opcional) En el cuerpo de la página, ingresar un texto 6) Dar clic en "Publish" 7) Dar clic en "Continue, final review" 8) Dar clic en "Publish page, right now" 9) Ir a la ULR de [páginas](https://ghost-grupo-11.onrender.com/ghost/#/pages) de Ghost | Positivo|
+| 7             | Pages         |              | Positivo |
+| 8             | Pages         |              | Negativo |
 | 9             | Pages         |              |                   |
 | 10            | Pages         |              |                   |
 | 11            | Posts         |              |                   |
