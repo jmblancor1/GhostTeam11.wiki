@@ -39,7 +39,7 @@ Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con
 | 13            | Posts         |              |                   |
 | 14            | Posts         |              |                   |
 | 15            | Posts         |              |                   |
-| 16            | Members       |              |                   |
+| 16            | Members       |   **Crear un nuevo miembro exitosamente:** 1) Ingresar a Ghost con credenciales. 2) Dar click en "Members". 3) Dar click en "New member". 4) Ingresar en el campo nombre el nombre del miembro. 5) Ingresar en el campo email el correo del miembro. 6) Ingresar en el campo nota la nota que se le quiera añadir al miembro. 7) Dar click en “Save”. 8) Dar click en "Members". 9) Recargar la página. 10) Verificar la creación buscando el miembro anteriormente creado por el email y darle click.|       Exitoso          |
 | 17            | Members       |              |                   |
 | 18            | Members       |              |                   |
 | 19            | Tags          |              |                   |
