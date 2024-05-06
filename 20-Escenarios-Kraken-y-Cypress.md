@@ -6,6 +6,8 @@ Se seleccionaron las siguientes funcionalidades de Ghost sobre las que se ejecut
 
 ## 2. Pages:
 
+La funcionalidad de "Pages" permite a los administradores gestionar todas las acciones relacionadas con la publicación de páginas usando Ghost. Entre estas acciones se encuentran la creación, edición, eliminación, publicación al momento y publicación de manera programada de páginas.
+
 ## 3. Posts:
 
 ## 4. Members:
