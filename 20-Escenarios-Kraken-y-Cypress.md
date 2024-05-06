@@ -34,11 +34,14 @@ Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con
 | 8             | Pages         | **Crear una página con título superior a 255 caracteres:** 1) Ingresar a Ghost con credenciales. 2) Dar clic en "Pages". 3) Dar clic en "New page" 4) En el título de la página, ingresar un texto no mayor a 255 caracteres 5) (Opcional) En el cuerpo de la página, ingresar un texto 6) Dar clic en "Publish" 7) Verificar que se haya generado un aviso de validación fallida  | Negativo |
 | 9             | Pages         |              |                   |
 | 10            | Pages         |              |                   |
-| 11            | Posts         |              |                   |
-| 12            | Posts         |              |                   |
-| 13            | Posts         |              |                   |
-| 14            | Posts         |              |                   |
-| 15            | Posts         |              |                   |
+| 11            | Posts/Drafts  | Debería crear y luego editar un borrador de post.(Kraken y Cypress).  |  Positivo                 |
+| 12            | Posts/Drafts  | Debería crear un draft post sin descripción.(Kraken y Cypress).       |  Negativo                 |
+| 13            | Posts/Drafts  | Debería eliminar un draft post creado.(Kraken).                       |  Positivo                 |
+| 14            | Posts/Drafts  | Cancelar la eliminacion de un draft post creado.(Kraken)              |  Negativo                 |
+| 15            | Posts/Drafts  | Crear Draft Post y publicarlo y verificarlo en posts Publicados.(Kraken)| Positivo                |
+|               | Posts/Drafts  | Debería verificar la habilitación del boton publicar cuando el titulo tiene solo caracteres especiales.(Cypress).                       |  Negativo                 |
+|               | Posts/Drafts  | Debería crear un draft post con título y descripción validando la cantidad de palabras.(Cypress)              |  Negativo                 |
+|               | Posts/Drafts  | Debería crear un draft post con un título y contenido con caracteres especiales.(Cypress)| Negativo                |
 | 16            | Members       |   **Crear un nuevo miembro exitosamente:** 1) Ingresar a Ghost con credenciales. 2) Dar click en "Members". 3) Dar click en "New member". 4) Ingresar en el campo nombre el nombre del miembro. 5) Ingresar en el campo email el correo del miembro. 6) Ingresar en el campo nota la nota que se le quiera añadir al miembro. 7) Dar click en “Save”. 8) Dar click en "Members". 9) Recargar la página. 10) Verificar la creación buscando el miembro anteriormente creado por el email y darle click.|       Exitoso          |
 | 17            | Members       |              |                   |
 | 18            | Members       |              |                   |
