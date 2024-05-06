@@ -26,8 +26,8 @@ Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con
 
 | Id escenario  | Funcionalidad | Escenario    | Tipo de escenario |
 |---------------|---------------|--------------|-------------------|
-| 1             | Settings      | **Acceder a las configuraciones de ghost: Información de publicación.** 1) Ingresar a Ghost con credenciales 2) Dar clic en "Settings" 3) Dar clic en "General" 4) Dar click en el botón "Expand" 5) Ingresar un título y una descripción para la publicación. 6) Click en el botoón "Save"   |Positivo           |
-| 2             | Settings      | Acceder a las configuraciones de ghost: Metadatos                      |Positivo           |
+| 1             | Settings      | **Acceder a las configuraciones de ghost: Información de publicación.** 1) Ingresar a Ghost con credenciales 2) Dar clic en "Settings" 3) Dar clic en "General" 4) En el apartado "Title & description" dar clic en el botón "Expand" 5) Ingresar un título y una descripción para la publicación. 6) Clic en el botón "Save"   |Positivo           |
+| 2             | Settings      |  **Acceder a las configuraciones de ghost: Metadatos.** 1) Ingresar a Ghost con credenciales 2) Dar clic en "Settings" 3) Dar clic en "General" 4) En el apartado "Meta data" dar clic en el botón "Expand" 5) Ingresar un título para el metadato. 6) Clic en el botón "Save"                       |Positivo           |
 | 3             | Settings      | Acceder a las configuraciones de ghost: Personas (staff)               |Mixto              |
 | 4             | Settings      | Acceder a las configuraciones de ghost: Añadir código a una publicación|Positivo           |
 | 5             | Settings      |              |                   |
