@@ -30,3 +30,17 @@ A continuación, encontrará algunos pros y contras de dos herramientas de autom
 |**2.**|**Extensible:** Kraken es extensible y permite integrar fácilmente otras bibliotecas y módulos de Node.js para satisfacer las necesidades específicas de la aplicación|**Documentación limitada:** Aunque Kraken tiene documentación, puede no ser tan completa o extensa como la de otros frameworks populares.|
 |**3.**|**Arquitectura modular:** Kraken utiliza una arquitectura modular basada en Express.js, lo que permite a los desarrolladores organizar su código de manera más limpia y modularizada.|**Madurez y mantenimiento:**  Aunque Kraken ha sido utilizado en varios proyectos y tiene una comunidad activa, puede que no tenga la misma cantidad de recursos y soporte que otros frameworks más establecidos como Express.|
 |**4.**|**Soporte de Blueprints:** Kraken proporciona soporte para Blueprints, que son plantillas predefinidas para la creación rápida de aplicaciones con ciertas características, como la autenticación de usuario.|**Flexibilidad limitada:**  Algunos desarrolladores pueden encontrar que la estructura y las convenciones de Kraken limitan su flexibilidad para adaptarse a casos de uso específicos o requerimientos avanzados de la aplicación.|
+
+
+
+## Resemble.js
+
+|Nº |Pros                            |Contras                     |
+|---|--------------------------------|---------------------------|
+
+
+
+## Backstop.js
+
+|Nº |Pros                            |Contras                     |
+|---|--------------------------------|---------------------------|
