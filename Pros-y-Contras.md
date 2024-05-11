@@ -37,6 +37,7 @@ A continuación, encontrará algunos pros y contras de dos herramientas de autom
 
 |Nº |Pros                            |Contras                     |
 |---|--------------------------------|---------------------------|
+|**1.**|Descripcion pro |Descripcion contra|
 
 
 
@@ -44,3 +45,4 @@ A continuación, encontrará algunos pros y contras de dos herramientas de autom
 
 |Nº |Pros                            |Contras                     |
 |---|--------------------------------|---------------------------|
+|**1.**|Descripcion pro |Descripcion contra|
