@@ -1,4 +1,4 @@
-A continuación, encontrará algunos pros y contras de dos herramientas de automatización de pruebas ampliamente utilizadas: RIPuppet, Cypress y Kraken. Estas herramientas son valoradas por su capacidad para automatizar pruebas de extremo a extremo en aplicaciones web, pero difieren en cuanto a su enfoque, características y facilidad de uso.
+A continuación, encontrará algunos pros y contras de herramientas de automatización de pruebas ampliamente utilizadas. Estas herramientas son valoradas por su capacidad para automatizar pruebas de extremo a extremo en aplicaciones web, pero difieren en cuanto a su enfoque, características y facilidad de uso.
 
 ## Cypress
 
