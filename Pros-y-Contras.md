@@ -37,8 +37,9 @@ A continuación, encontrará algunos pros y contras de herramientas de automatiz
 
 |Nº |Pros                            |Contras                     |
 |---|--------------------------------|---------------------------|
-|**1.**|Descripcion pro |Descripcion contra|
-
+|**1.**|**Análisis de Imágenes:** Permite analizar imágenes para obtener información sobre sus colores y dimensiones, lo que es útil en pruebas automatizadas y control de calidad de interfaces gráficas. |**Limitaciones en la Detección de Diferencias:** Puede tener dificultades para detectar diferencias menores o en áreas con patrones complejos debido a su enfoque en diferencias de color y estructura visibles.|
+|**2.**|**Comparación Visual:** Es capaz de comparar dos imágenes para identificar diferencias visuales. Esto es especialmente útil en pruebas de regresión visual, donde necesitas asegurarte de que los cambios en el código no han roto la interfaz de usuario esperada. |**Dependencia del Navegador:** Aunque es versátil, el rendimiento y las capacidades de Resemble.js pueden variar entre diferentes navegadores, especialmente en versiones más antiguas que no soportan completamente HTML5 y JavaScript moderno.|
+|**3.**|**Facilidad de Uso:** Resemble.js ofrece una API simple y clara que facilita su integración en proyectos existentes y su uso para nuevas implementaciones. |**Rendimiento con Imágenes Grandes:** El análisis y comparación de imágenes muy grandes puede ser lento y consumir considerable cantidad de recursos del navegador, lo que podría afectar el rendimiento general de la aplicación.|
 
 
 ## Backstop.js
