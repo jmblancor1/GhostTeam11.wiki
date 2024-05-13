@@ -21,3 +21,6 @@
 ----------
 #### 10 escenarios modificados v3.42.9
 * [Escenarios-v3.42.9](10-Escenarios-ghost-v3.42.9#escenarios)
+----------
+#### Video VRT
+* [Video Test Regresion Visual](https://)
