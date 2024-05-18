@@ -25,5 +25,5 @@
 #### Video VRT
 * [Video Test Regresion Visual](https://youtu.be/j1yUhxBiQXE) 
 #### 120 escenarios Cypress 
-* [Escenarios](120-Escenarios Cypress)
+* [Escenarios](120-Escenarios-de-Cypress)
 ----------
