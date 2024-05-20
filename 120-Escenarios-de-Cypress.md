@@ -22,7 +22,7 @@ La funcionalidad de “Tags” es una herramienta para organizar, buscar y relac
 
 # Escenarios
 
-Se seleccionaron 20 escenarios para realizar pruebas automatizadas E2E tanto con Kraken como con Cypress.
+Se seleccionaron 120 casos para realizar pruebas automatizadas de validación de datos tanto con Kraken como con Cypress.
 
 | Id escenario  | Funcionalidad | Escenario    | Tipo de escenario | Estrategia |
 |---------------|---------------|--------------|-------------------|------------|
