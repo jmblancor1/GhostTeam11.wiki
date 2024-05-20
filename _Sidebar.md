@@ -29,4 +29,4 @@
 * [Escenarios](120-Escenarios-de-Cypress)
 ----------
 #### Descripción estrategias generación de datos
-* [Descripción estrategia de generación de datos utilizadas](Descripción-de-las-estrategias-usadas
+* [Descripción estrategia de generación de datos utilizadas](Descripción-de-las-estrategias-usadas)
