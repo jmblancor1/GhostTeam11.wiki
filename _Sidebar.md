@@ -24,6 +24,9 @@
 ----------
 #### Video VRT
 * [Video Test Regresion Visual](https://youtu.be/j1yUhxBiQXE) 
+----------
 #### 120 escenarios Cypress 
 * [Escenarios](120-Escenarios-de-Cypress)
 ----------
+#### Descripción estrategias generación de datos
+* [Escenarios](120-Escenarios-de-Cypress)
