@@ -30,3 +30,7 @@
 ----------
 #### Descripción estrategias generación de datos
 * [Descripción estrategia de generación de datos utilizadas](Descripción-de-las-estrategias-usadas)
+
+----------
+#### Entrega final
+* [Entrega final](Entrega-Final)
